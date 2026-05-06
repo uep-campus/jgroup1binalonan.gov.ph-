@@ -1,0 +1,244 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Our Team</title>
+
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        background: #f4f4f4;
+      }
+
+      .container {
+        padding: 30px;
+        text-align: center;
+      }
+
+      .team {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 25px;
+        margin-top: 20px;
+      }
+
+      .member {
+        background: white;
+        width: 230px;
+        padding: 20px;
+        border-radius: 15px;
+        box-shadow: 0 5px 12px rgba(0, 0, 0, 0.1);
+        text-align: center;
+        transition: transform 0.2s ease;
+      }
+
+      .member:hover {
+        transform: scale(1.05);
+      }
+
+      .member img {
+        width: 120px;
+        height: 120px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #333;
+      }
+
+      .name {
+        font-size: 18px;
+        font-weight: bold;
+        margin-top: 10px;
+      }
+
+      .role-title {
+        font-size: 14px;
+        color: #444;
+        margin-top: 5px;
+        font-weight: bold;
+      }
+
+      .role-desc {
+        font-size: 12px;
+        color: #666;
+        margin-top: 5px;
+        line-height: 1.4;
+      }
+
+      .navbar {
+        background-color: #6d1b1b;
+        color: white;
+        padding: 15px 40px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+
+      .navbar h1 {
+        font-size: 18px;
+      }
+
+      .nav-links a {
+        color: white;
+        text-decoration: none;
+        margin-left: 20px;
+        font-size: 14px;
+      }
+
+      .nav-links a:hover {
+        text-decoration: underline;
+      }
+
+      .portal-btn {
+        border: 1px solid white;
+        padding: 5px 10px;
+        border-radius: 5px;
+      }
+
+      /* ABOUT SECTION */
+      .about-section {
+        padding: 60px 20px;
+        display: flex;
+        justify-content: center;
+      }
+
+      .about-container {
+        background-color: #ffffff;
+        max-width: 950px;
+        width: 100%;
+        padding: 35px;
+        border-radius: 15px;
+        box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .about-container h2 {
+        font-size: 30px;
+        margin-bottom: 20px;
+        color: #6d1b1b;
+      }
+
+      .about-container p {
+        font-size: 16px;
+        line-height: 1.7;
+        color: #444;
+        margin-bottom: 15px;
+        text-align: justify;
+      }
+
+      /* FOOTER */
+      .footer {
+        background-color: #6d1b1b;
+        color: white;
+        text-align: center;
+        padding: 15px;
+        margin-top: 40px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <div class="navbar">
+      <h1>University of Eastern Pangasinan</h1>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admissions</a>
+        <a href="news.html">News & Events</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+        <a href="StudPortal.html" class="portal-btn">Student Portal</a>
+      </div>
+    </div>
+
+    <div class="container">
+      <h2>About Our Development Team</h2>
+      <p>Each member has a specific role in developing the system</p>
+
+      <div class="team">
+        <!-- PROJECT MANAGER -->
+        <div class="member">
+          <img src="CRCme.jpg" alt="Daligdig" />
+          <div class="name">Florentino Daligdig III</div>
+          <div class="role-title">Project Manager</div>
+          <div class="role-desc">
+            Organizes the group<br />
+            Coordinates with the teacher
+          </div>
+        </div>
+
+        <!-- UI/UX DESIGNER -->
+        <div class="member">
+          <img src="harley.jpg" alt="Abrea" />
+          <div class="name">Harley Abrea</div>
+          <div class="role-title">UI/UX Designer</div>
+          <div class="role-desc">
+            Designs website layout<br />
+            Chooses color scheme and style<br />
+            Creates wireframe structure
+          </div>
+        </div>
+
+        <!-- HTML DEVELOPER -->
+        <div class="member">
+          <img src="maridel.jpg" alt="Abad" />
+          <div class="name">Maridel Abad</div>
+          <div class="role-title">HTML Developer</div>
+          <div class="role-desc">
+            Builds website structure using HTML<br />
+            Organizes content and sections
+          </div>
+        </div>
+
+        <!-- CSS DESIGNER -->
+        <div class="member">
+          <img src="sumajit.jpg" alt="Sumajit" />
+          <div class="name">Mark Anthony Sumajit</div>
+          <div class="role-title">CSS Designer</div>
+          <div class="role-desc">
+            Styles website using CSS<br />
+            Colors, fonts, spacing, layout
+          </div>
+        </div>
+
+        <!-- JAVASCRIPT DEVELOPER -->
+        <div class="member">
+          <img src="quiapos.jpg" alt="Quiapos" />
+          <div class="name">Freddie Quiapos</div>
+          <div class="role-title">JavaScript Developer</div>
+          <div class="role-desc">
+            Adds interactivity<br />
+            Buttons, alerts, functions
+          </div>
+        </div>
+
+        <!-- CONTENT CREATOR -->
+        <div class="member">
+          <img src="velbis.jpg" alt="Velbis" />
+          <div class="name">Jezriel Dwayne Velbis</div>
+          <div class="role-title">Content Creator</div>
+          <div class="role-desc">
+            Writes website content<br />
+            Finds images and media
+          </div>
+        </div>
+
+        <!-- TESTER / DEBUGGER -->
+        <div class="member">
+          <img src="lopez.jpg" alt="Lopez" />
+          <div class="name">Justin Kriesler Lopez</div>
+          <div class="role-title">Tester / Debugger</div>
+          <div class="role-desc">
+            Tests website<br />
+            Finds and fixes errors<br />
+            Checks device compatibility
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="footer">© 2026 University of Eastern Pangasinan</div>
+  </body>
+</html>

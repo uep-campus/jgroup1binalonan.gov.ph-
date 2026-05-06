@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Subject List</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+      }
+
+      /* Topbar */
+      .topbar {
+        background: #6d1b1b;
+        color: white;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 15px 30px;
+      }
+
+      .topbar nav a {
+        color: white;
+        margin: 0 10px;
+        text-decoration: none;
+      }
+
+      .portal-btn {
+        border: 1px solid white;
+        background: transparent;
+        color: white;
+        padding: 8px 12px;
+        cursor: pointer;
+      }
+
+      /* Layout */
+      .container {
+        display: grid;
+        grid-template-columns: 250px 1fr 300px;
+        gap: 20px;
+        padding: 20px;
+        align-items: start;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      .profile {
+        display: flex;
+        margin-bottom: 20px;
+      }
+
+      .avatar {
+        background: #6d1b1b;
+        color: white;
+        padding: 12px;
+        border-radius: 50%;
+        margin-right: 10px;
+      }
+
+      .sidebar ul {
+        list-style: none;
+      }
+
+      .sidebar li {
+        padding: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .sidebar li:hover,
+      .active {
+        background: #6d1b1b;
+        color: white;
+      }
+
+      /* Main */
+      .main {
+        padding: 20px;
+      }
+
+      /* Table */
+      .subject-table {
+        width: 100%;
+        border-collapse: collapse;
+        background: white;
+        margin-top: 15px;
+        border-radius: 8px;
+        overflow: hidden;
+      }
+
+      .subject-table th,
+      .subject-table td {
+        padding: 12px;
+        border-bottom: 1px solid #ddd;
+        text-align: left;
+      }
+
+      .subject-table th {
+        background: #6d1b1b;
+        color: white;
+      }
+
+      /* Rightbar */
+      .rightbar .box {
+        background: white;
+        padding: 15px;
+        margin-bottom: 15px;
+        border-radius: 10px;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 10px;
+        background: #6d1b1b;
+        color: white;
+        margin-top: 123px;
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- TOPBAR -->
+    <header class="topbar">
+      <div>University of Eastern Pangasinan</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admissions</a>
+        <a href="news.html">News & Events</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="StudPortal.html" class="portal-btn">Student Portal</a>
+    </header>
+
+    <!-- LAYOUT -->
+    <div class="container">
+      <!-- SIDEBAR -->
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="avatar">NR</div>
+          <div>
+            <h4>Nico Robin</h4>
+            <p>ID: 20251234</p>
+          </div>
+        </div>
+
+        <ul>
+          <a href="StudPortal.html"><li>Dashboard</li></a>
+          <a href="Profile.html"><li>My Profile</li></a>
+          <a href="assignment.html"><li>Assignments</li></a>
+          <a href="subjectlist.html"><li>Subject List</li></a>
+        </ul>
+      </aside>
+
+      <!-- MAIN -->
+      <div class="main">
+        <h2>Subject List</h2>
+        <p>Your enrolled subjects.</p>
+
+        <table class="subject-table">
+          <tr>
+            <th>Subject</th>
+            <th>Instructor</th>
+            <th>Schedule</th>
+          </tr>
+
+          <tr>
+            <td>Discrete Mathematics</td>
+            <td>Prof. Santos</td>
+            <td>Mon & Wed - 10:00 AM</td>
+          </tr>
+
+          <tr>
+            <td>Human Computer Interaction</td>
+            <td>Prof. Reyes</td>
+            <td>Tue & Thu - 1:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Programming 2</td>
+            <td>Prof. Cruz</td>
+            <td>Fri - 3:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Readings in Philippine History</td>
+            <td>Prof. Dela Cruz</td>
+            <td>Mon - 1:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>Ethics</td>
+            <td>Prof. Ramirez</td>
+            <td>Wed - 3:00 PM</td>
+          </tr>
+
+          <tr>
+            <td>NSTP 2</td>
+            <td>Prof. Garcia</td>
+            <td>Sat - 8:00 AM</td>
+          </tr>
+        </table>
+      </div>
+
+      <!-- RIGHT SIDEBAR -->
+      <div class="rightbar">
+        <div class="box">
+          <h4>Notes</h4>
+          <p>Check your schedules regularly.</p>
+        </div>
+
+        <div class="box">
+          <h4>Reminder</h4>
+          <p>Midterms coming soon.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- FOOTER -->
+    <footer>
+      <p>© 2026 University of Eastern Pangasinan</p>
+    </footer>
+  </body>
+</html>

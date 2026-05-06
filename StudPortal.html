@@ -1,0 +1,340 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Student Dashboard</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #f5f5f5;
+      }
+
+      /* Topbar */
+      .topbar {
+        background: #6d1b1b;
+        color: white;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 30px;
+      }
+
+      .topbar nav a {
+        margin: 0 10px;
+        color: white;
+        text-decoration: none;
+        font-size: 14px;
+      }
+
+      .portal-btn {
+        background: transparent;
+        border: 1px solid white;
+        padding: 8px 12px;
+        color: white;
+        cursor: pointer;
+      }
+
+      /* Layout */
+      .container {
+        display: grid;
+        grid-template-columns: 250px 1fr 300px;
+        gap: 20px;
+        padding: 20px;
+      }
+
+      /* Sidebar */
+      .sidebar {
+        background: white;
+        padding: 20px;
+        border-radius: 8px;
+      }
+
+      .profile {
+        display: flex;
+        align-items: center;
+        margin-bottom: 20px;
+      }
+
+      .avatar {
+        background: #6d1b1b;
+        color: white;
+        padding: 12px;
+        border-radius: 50%;
+        margin-right: 10px;
+      }
+
+      .sidebar ul {
+        list-style: none;
+      }
+
+      .sidebar li {
+        padding: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      .sidebar li.active,
+      .sidebar li:hover {
+        background: #6d1b1b;
+        color: white;
+      }
+
+      /* Main */
+      .main {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .cards {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+      }
+
+      .card {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .card h2 {
+        font-size: 28px;
+        margin: 10px 0;
+      }
+
+      /* Schedule */
+      .schedule {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .row {
+        display: flex;
+        justify-content: space-between;
+        margin: 10px 0;
+
+        align-items: flex-start;
+        gap: 30px;
+      }
+
+      .row span:first-child {
+        width: 90px;
+      }
+
+      .row p {
+        margin-left: 10px;
+      }
+
+      .row div {
+        flex: 1;
+      }
+
+      .tag {
+        background: #ddd;
+        padding: 5px 10px;
+        border-radius: 12px;
+      }
+
+      .progress {
+        background: #f8caca;
+        color: #a00;
+      }
+
+      /* Announcements */
+      .announcements {
+        background: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .announcements ul {
+        padding-left: 20px;
+      }
+
+      /* Right Sidebar */
+      .rightbar .box {
+        background: white;
+        padding: 25px;
+        margin-bottom: 25px;
+        border-radius: 10px;
+      }
+
+      .help {
+        background: #6d1b1b;
+        color: white;
+        padding: 20px;
+        border-radius: 10px;
+      }
+
+      .help button {
+        margin-top: 10px;
+        padding: 8px;
+        border: none;
+        background: white;
+        color: #6d1b1b;
+        cursor: pointer;
+      }
+
+      /* Footer */
+      footer {
+        text-align: center;
+        padding: 15px;
+        background: #6d1b1b;
+        color: white;
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="logo">University of Eastern Pangasinan</div>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="about.html">About</a>
+        <a href="courses.html">Courses</a>
+        <a href="admission.html">Admissions</a>
+        <a href="news.html">News & Events</a>
+        <a href="team.html">Team</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a href="StudPortal.html" class="portal-btn">Student Portal</a>
+    </header>
+
+    <div class="container">
+      <aside class="sidebar">
+        <div class="profile">
+          <div class="avatar">NR</div>
+          <div>
+            <h4>Nico Robin</h4>
+            <p>Student ID: 20251234</p>
+          </div>
+        </div>
+
+        <ul>
+          <a href="StudPortal.html"><li>Dashboard</li></a>
+          <a href="Profile.html"><li>My Profile</li></a>
+          <a href="assignment.html"><li>Assignments</li></a>
+          <a href="subjectlist.html"><li>Subject List</li></a>
+        </ul>
+      </aside>
+
+      <main class="main">
+        <div class="welcome">
+          <h1>Welcome back, Robin!</h1>
+          <p>Here's what's happening on your campus.</p>
+        </div>
+
+        <div class="cards">
+          <div class="card">
+            <h3>My Courses</h3>
+            <h2>5</h2>
+            <p>Enrolled Courses</p>
+          </div>
+          <div class="card">
+            <h3>Upcoming Assignments</h3>
+            <h2>2</h2>
+            <p>Due This Week</p>
+          </div>
+          <div class="card">
+            <h3>Upcoming Exams</h3>
+            <h2>1</h2>
+            <p>Scheduled</p>
+          </div>
+          <div class="card">
+            <h3>Unread Announcements</h3>
+            <h2>3</h2>
+            <p>New Updates</p>
+          </div>
+        </div>
+
+        <div class="schedule">
+          <h3>My Schedule</h3>
+
+          <div class="row">
+            <span>09:00 AM</span>
+            <div>
+              <strong>Descrete Mathematics</strong>
+              <p>Annex Z Room 1</p>
+            </div>
+            <span class="tag progress">In Progress</span>
+          </div>
+
+          <div class="row">
+            <span>11:00 AM</span>
+            <div>
+              <strong>Reading in the Philippine History</strong>
+              <p>Annex T Room 6</p>
+            </div>
+            <span class="tag">Upcoming</span>
+          </div>
+
+          <div class="row">
+            <span>02:00 PM</span>
+            <div>
+              <strong>Human Computer Interaction</strong>
+              <p>Annex X Room 3</p>
+            </div>
+            <span class="tag">Upcoming</span>
+          </div>
+
+          <div class="row">
+            <span>04:00 PM</span>
+            <div>
+              <strong>Computer Programming 3</strong>
+              <p>Annex Y Room 2</p>
+            </div>
+            <span class="tag">Upcoming</span>
+          </div>
+        </div>
+
+        <div class="announcements">
+          <h3>Announcements</h3>
+          <ul>
+            <li>College Fair 2026 will be held on May 20.</li>
+            <li>Last day to drop a course without penalty is May 15.</li>
+            <li>Summer internship applications are now open.</li>
+          </ul>
+        </div>
+      </main>
+
+      <aside class="rightbar">
+        <div class="box">
+          <h3>Important Dates</h3>
+          <p>May 15 - Last Day to Drop Course</p>
+          <p>May 20 - College Fair 2025</p>
+          <p>Jun 05 - Final Exams Begin</p>
+          <p>Jun 12 - Semester Ends</p>
+        </div>
+
+        <div class="box">
+          <h3>Quick Links</h3>
+          <ul>
+            <li>Course Materials</li>
+            <li>Transcript</li>
+            <li>Pay Fees</li>
+            <li>Academic Advising</li>
+          </ul>
+        </div>
+
+        <div class="help">
+          <h3>Need Help?</h3>
+          <p>Our support team is here for you.</p>
+          <a href="contact.html"><button>Contact Support</button></a>
+        </div>
+      </aside>
+    </div>
+
+    <footer>
+      <p>© 2026 University of Eastern Pangasinan</p>
+    </footer>
+  </body>
+</html>

@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your School University</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+      }
+      /* Navbar */
+      nav {
+        background-color: #6d1b1b;
+        padding: 10px 20px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      nav .logo {
+        color: white;
+        font-weight: bold;
+      }
+      nav ul {
+        list-style: none;
+        display: flex;
+        margin: 0;
+        padding: 0;
+      }
+      nav ul li {
+        margin-left: 20px;
+      }
+      nav ul li a {
+        color: white;
+        text-decoration: none;
+      }
+      nav .portal {
+        border: 1px solid white;
+        padding: 5px 10px;
+        color: white;
+        text-decoration: none;
+      }
+
+      /* News & Events Section */
+      #news-events {
+        padding: 40px 20px;
+        background: #f9f9f9;
+      }
+      #news-events h2 {
+        text-align: center;
+        margin-bottom: 30px;
+      }
+      .grid {
+        display: grid;
+        grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+        gap: 20px;
+      }
+      .card {
+        background: white;
+        border: 1px solid #ddd;
+        border-radius: 5px;
+        overflow: hidden;
+        display: flex;
+        flex-direction: column;
+      }
+      .card img {
+        width: 100%;
+        height: 180px;
+        object-fit: cover;
+      }
+      .card .content {
+        padding: 15px;
+        flex-grow: 1;
+      }
+      .card .content h3 {
+        margin: 0 0 10px;
+        font-size: 18px;
+        color: darkred;
+      }
+      .card .content p {
+        font-size: 14px;
+        color: #333;
+      }
+      .card .footer {
+        padding: 10px 15px;
+        font-size: 12px;
+        color: gray;
+        background: #fafafa;
+      }
+
+      /* Footer */
+      footer {
+        background-color: #6d1b1b;
+        color: white;
+        padding: 30px 20px;
+      }
+      .footer-container {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 20px;
+      }
+      .footer-container h4 {
+        margin-bottom: 10px;
+        font-size: 16px;
+      }
+      .footer-container p,
+      .footer-container a {
+        font-size: 14px;
+        color: #6d1b1b;
+        text-decoration: none;
+        margin: 5px 0;
+        display: block;
+      }
+
+      .footer-bottom {
+        background-color: #6d1b1b;
+        color: white;
+        text-align: center;
+        margin-top: 20px;
+        font-size: 12px;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Navbar -->
+    <nav>
+      <div class="logo">UNIVERSITY OF EASTERN PANGASINAN</div>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="courses.html">Course</a></li>
+        <li><a href="admission.html">Admissions</a></li>
+        <li><a href="news.html">News & Events</a></li>
+        <li><a href="team.html">Team</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+      <a href="StudPortal.html" class="portal">Student Portal</a>
+    </nav>
+
+    <!-- News & Events Section -->
+    <section id="news-events">
+      <h2>News & Events</h2>
+      <div class="grid">
+        <!-- Card 1 -->
+        <div class="card">
+          <img src="one.jpg" alt="Event 1" />
+          <div class="content">
+            <h3>WATER SURVIVAL</h3>
+            <p>
+              An NSTP training for all first-year students, teaching basic water
+              safety, rescue, and survival skills.
+            </p>
+          </div>
+          <div class="footer">Posted: February 23,2026</div>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="card">
+          <img src="two.jpg" alt="Event 2" />
+          <div class="content">
+            <h3>ENTREPRENEURSHIP FAIR</h3>
+            <p>
+              Students showcased teamwork and creativity through exhibits and
+              activities, highlighting entrepreneurial spirit and collaborative
+              innovation.
+            </p>
+          </div>
+          <div class="footer">Posted: April 23,2026</div>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="card">
+          <img src="three.jpg" alt="Event 3" />
+          <div class="content">
+            <h3>IT WEEK</h3>
+            <p>
+              celebration of information technology that features activities,
+              exhibits, and competitions highlighting students’ skills in
+              programming, innovation, and digital solutions.
+            </p>
+          </div>
+          <div class="footer">Posted: November 20,2026</div>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="card">
+          <img src="four.jpg" alt="Event 4" />
+          <div class="content">
+            <h3>FUNRUN</h3>
+            <p>
+              A school-wide event that encouraged students to join a fun run,
+              promoting fitness, unity, and school spirit.
+            </p>
+          </div>
+          <div class="footer">Posted: December 10,2026</div>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="card">
+          <img src="five.jpg" alt="Event 5" />
+          <div class="content">
+            <h3>COMMUNITY OUTREACH</h3>
+            <p>
+              Volunteers joined outreach programs to support local communities.
+            </p>
+          </div>
+          <div class="footer">Posted: December 5,2025</div>
+        </div>
+
+        <!-- Card 6 -->
+        <div class="card">
+          <img src="six.jpg" alt="Event 6" />
+          <div class="content">
+            <h3>NSTP EVENT</h3>
+            <p>
+              A school event that trained students in basic first aid skills,
+              including proper response to emergencies, injury care, and safety
+              awareness. It aimed to prepare students to act quickly and
+              responsibly during accidents inside and outside campus.
+            </p>
+          </div>
+          <div class="footer">Posted: October 15,2025</div>
+        </div>
+
+        <!-- Card 7 -->
+        <div class="card">
+          <img src="seven.jpg" alt="Event 7" />
+          <div class="content">
+            <h3>CAPSTONE X CAPSTONE PROJECT EXHIBIT</h3>
+            <p>
+              A proud moment for graduating students as they present their final
+              projects, reflecting hard work, innovation, and academic growth.
+            </p>
+          </div>
+          <div class="footer">Posted: November 20,2025</div>
+        </div>
+
+        <!-- Card 8 -->
+        <div class="card">
+          <img src="eight.jpg" alt="Event 8" />
+          <div class="content">
+            <h3>JPIA SEMINAR</h3>
+            <p>
+              It gathered students to inspire and prepare them for their future
+              profession through talks and activities.>
+            </p>
+          </div>
+          <div class="footer">Posted: APRIL 21,2026</div>
+        </div>
+
+        <!-- Card 9 -->
+        <div class="card">
+          <img src="nine.jpg" alt="Event 9" />
+          <div class="content">
+            <h3>BUILD AND DISASSEMBLE RACE</h3>
+            <p>
+              An exciting hands-on challenge where students tested their
+              technical skills by assembling and disassembling components with
+              speed and precision.
+            </p>
+          </div>
+          <div class="footer">Posted:November 15,2025</div>
+        </div>
+
+        <!-- Card 10 -->
+        <div class="card">
+          <img src="ten.jpg" alt="Event 10" />
+          <div class="content">
+            <h3>CRIM WEEK</h3>
+            <p>
+              vent where students take part in activities, seminars, and
+              competitions that help them learn more about crime prevention, law
+              enforcement, and the criminal justice system in a fun and engaging
+              way.
+            </p>
+          </div>
+          <div class="footer">Posted: April 20,2026</div>
+        </div>
+      </div>
+    </section>
+    <div class="footer-bottom">© 2026 UNIVERSITY OF EASTERN PANGASINAN</div>
+  </body>
+</html>

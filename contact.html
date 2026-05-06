@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact Us</title>
+
+    <style>
+      * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: "Segoe UI", sans-serif;
+      }
+
+      body {
+        background: #f4f4f4;
+      }
+
+      /* NAVBAR */
+      nav {
+        background: #6d1b1b;
+        color: white;
+        padding: 15px 40px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .logo {
+        font-size: 18px;
+        font-weight: bold;
+      }
+
+      .nav-right {
+        display: flex;
+        align-items: center;
+        gap: 25px;
+      }
+
+      nav ul {
+        list-style: none;
+        display: flex;
+        gap: 20px;
+      }
+
+      nav ul li a {
+        text-decoration: none;
+        color: white;
+        font-size: 14px;
+      }
+
+      nav ul li a:hover {
+        text-decoration: underline;
+      }
+
+      /* SUCCESS POPUP */
+      .success {
+        display: none;
+        position: fixed;
+        top: 20px;
+        right: 20px;
+        background: #4caf50;
+        color: white;
+        padding: 15px 20px;
+        border-radius: 8px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        font-weight: bold;
+        z-index: 1000;
+      }
+
+      /* BUTTON */
+      .portal-btn {
+        text-decoration: none;
+        color: white;
+        border: 1px solid white;
+        padding: 6px 12px;
+        border-radius: 6px;
+        font-size: 13px;
+        transition: 0.3s;
+      }
+
+      .portal-btn:hover {
+        background: white;
+        color: #800000;
+      }
+
+      /* TITLE */
+      .title {
+        padding: 30px 60px 10px;
+        font-size: 32px;
+        font-weight: bold;
+      }
+
+      /* CONTENT */
+      .container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 30px;
+        padding: 20px 60px 50px;
+      }
+
+      .card {
+        background: white;
+        padding: 25px;
+        border-radius: 10px;
+        box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+      }
+
+      .card h3 {
+        margin-bottom: 15px;
+        color: #800000;
+      }
+
+      .info p {
+        margin-bottom: 10px;
+        font-size: 14px;
+      }
+
+      .info strong {
+        color: #800000;
+      }
+
+      /* FORM */
+      form {
+        display: flex;
+        flex-direction: column;
+        gap: 15px;
+      }
+
+      input,
+      textarea {
+        padding: 12px;
+        border-radius: 6px;
+        border: 1px solid #ccc;
+      }
+
+      input:focus,
+      textarea:focus {
+        border-color: #800000;
+        outline: none;
+      }
+
+      button {
+        width: 100px;
+        align-self: flex-end;
+        background: #800000;
+        color: white;
+        border: none;
+        padding: 10px;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+
+      button:hover {
+        background: #a00000;
+      }
+
+      /* FOOTER */
+      footer {
+        text-align: center;
+        padding: 15px;
+        margin-top: 68px;
+        background: #6d1b1b;
+        color: white;
+      }
+
+      /* RESPONSIVE */
+      @media (max-width: 768px) {
+        nav {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+        }
+
+        .nav-right {
+          flex-direction: column;
+          align-items: flex-start;
+          gap: 10px;
+        }
+
+        .container {
+          grid-template-columns: 1fr;
+          padding: 20px;
+        }
+
+        .title {
+          padding: 20px;
+        }
+      }
+    </style>
+  </head>
+
+  <body>
+    <!-- NAVBAR -->
+    <nav>
+      <div class="logo">University of Eastern Pangasinan</div>
+
+      <div class="nav-right">
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="admission.html">Admissions</a></li>
+          <li><a href="news.html">News & Events</a></li>
+          <li><a href="team.html">Team</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+
+        <a href="StudPortal.html" class="portal-btn">Student Portal</a>
+      </div>
+    </nav>
+
+    <!-- TITLE -->
+    <div class="title">Contact Us</div>
+
+    <!-- CONTENT -->
+    <div class="container">
+      <!-- LEFT -->
+      <div class="card info">
+        <h3>School Information</h3>
+        <p><strong>Address:</strong> LaughTale, Grandline, Philippines</p>
+        <p><strong>Email:</strong> info@yourschool.edu</p>
+        <p><strong>Phone:</strong> +63 900 000 0000</p>
+        <p><strong>Office Hours:</strong> Mon - Fri (8:00 AM - 5:00 PM)</p>
+      </div>
+
+      <!-- RIGHT -->
+      <div class="card">
+        <h3>Send a Message</h3>
+
+        <form onsubmit="sendMessage(event)">
+          <input type="text" placeholder="Your name" required />
+          <input type="email" placeholder="Your email" required />
+          <textarea rows="5" placeholder="Your message" required></textarea>
+
+          <button type="submit">Send</button>
+        </form>
+      </div>
+    </div>
+
+    <!-- SUCCESS MESSAGE -->
+    <div class="success" id="successMsg">✅ Message sent successfully!</div>
+
+    <!-- FOOTER -->
+    <footer>© 2026 University of Eastern Pangasinan</footer>
+
+    <!-- SCRIPT -->
+    <script>
+      function sendMessage(event) {
+        event.preventDefault();
+
+        // show popup
+        document.getElementById("successMsg").style.display = "block";
+
+        // auto hide after 3 seconds
+        setTimeout(function () {
+          document.getElementById("successMsg").style.display = "none";
+        }, 3000);
+
+        // reset form
+        event.target.reset();
+      }
+    </script>
+  </body>
+</html>
